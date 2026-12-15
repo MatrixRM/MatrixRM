@@ -1,14 +1,22 @@
 # Roberto Mânica
 
-**Analista de Sistemas · Infraestrutura de TI · Automação**
+**Analista de Sistemas | Infraestrutura de TI, desenvolvimento e automação empresarial**
 
-Atuo com suporte e infraestrutura em ambientes corporativos com várias unidades. Também desenvolvo aplicações em Python para resolver problemas que encontro na operação, como acompanhar a manutenção de equipamentos e automatizar o atendimento.
+Minha experiência em suporte e infraestrutura em empresas com várias unidades orienta o que desenvolvo em Python. Ao analisar um processo, considero tanto a rotina de quem usa o sistema quanto o trabalho da equipe que vai monitorar o serviço e diagnosticar falhas.
 
-Sou formado em Análise e Desenvolvimento de Sistemas pelo Instituto Federal Catarinense (IFC).
+[LinkedIn](https://www.linkedin.com/in/roberto-m%C3%A2nica-0876a21b7/) · Graduado em Análise e Desenvolvimento de Sistemas pelo Instituto Federal Catarinense (IFC)
 
-[LinkedIn](https://www.linkedin.com/in/roberto-m%C3%A2nica-0876a21b7/)
+## Experiência profissional
 
-## Projetos em destaque
+- **Infraestrutura e suporte** — atendimento a usuários e diagnóstico de incidentes em estações de trabalho e redes.
+- **Monitoramento** — acompanhamento da disponibilidade de serviços e análise de indicadores para investigar falhas.
+- **Desenvolvimento e automação** — integração de aplicações, bancos de dados e dispositivos para automatizar tarefas do dia a dia.
+
+## Projeto aplicado · Totem de atendimento
+
+Desenvolvi um totem de emissão de senhas para atendimento. A aplicação em Flask roda em um Raspberry Pi, registra as senhas em SQLite e envia os comandos de impressão para uma impressora térmica via ESC/POS. Integrei o totem ao Zabbix para acompanhar sua disponibilidade.
+
+## Portfólio público
 
 ### [Controle de Ativos de TI](https://github.com/MatrixRM/Projeto_Ativos)
 
@@ -17,10 +25,6 @@ Protótipo em Django e PostgreSQL para consultar onde está cada equipamento, qu
 ### [PagSys](https://github.com/MatrixRM/pagsys)
 
 Aplicação demonstrativa em Django que acompanha preços e condições de pagamento. Quando o preço de um produto cai, o sistema pode avisar por SMS os clientes que já compraram aquele item. A integração usa a API da Twilio.
-
-## Infraestrutura e automação na prática
-
-Desenvolvi um totem de emissão de senhas para atendimento. A aplicação em Flask roda em um Raspberry Pi, registra as senhas em SQLite e envia os comandos de impressão para uma impressora térmica via ESC/POS. Integrei o totem ao Zabbix para acompanhar sua disponibilidade.
 
 ## Estudos de APIs
 
